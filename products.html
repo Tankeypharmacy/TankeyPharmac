@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Products — Tankey Pharmacy</title>
+<meta name="description" content="Browse medicines and health products available at Tankey Pharmacy." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;0,900;1,500&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="products">
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="brand">
+      <svg width="36" height="36" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="14" cy="22" r="9" stroke="#1F6F5C" stroke-width="3.2"/>
+        <line x1="14" y1="17.5" x2="14" y2="26.5" stroke="#B8863B" stroke-width="2.6" stroke-linecap="round"/>
+        <line x1="9.5" y1="22" x2="18.5" y2="22" stroke="#B8863B" stroke-width="2.6" stroke-linecap="round"/>
+        <line x1="22.5" y1="22" x2="38" y2="22" stroke="#B8863B" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M30 22 L33 22 L34.5 17 L36.5 27 L38 22" stroke="#D65A3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+      <span class="brand-word">Tankey Pharmacy<small>Where care is the key</small></span>
+    </a>
+    <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <ul class="nav-links" data-nav-links>
+      <li><a href="index.html" data-page-link="home">Home</a></li>
+      <li><a href="products.html" data-page-link="products">Products</a></li>
+      <li><a href="order.html" data-page-link="order">Order &amp; Refill</a></li>
+      <li><a href="contact.html" data-page-link="contact">Contact</a></li>
+      <li>
+        <a href="order.html" class="nav-cart" aria-label="View order">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-badge" data-cart-badge>0</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section style="padding-bottom:0;">
+    <div class="container">
+      <span class="eyebrow">Full catalogue</span>
+      <h1 style="font-size:clamp(1.8rem,3.6vw,2.6rem);">Find what you need</h1>
+      <p style="max-width:56ch;">Search by name or filter by category. Items marked <strong>Rx</strong> require a valid prescription — add them to your order and our pharmacist will confirm before dispensing.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:24px;">
+    <div class="container">
+      <div class="search-row">
+        <input type="text" class="search-input" id="search-input" placeholder="Search products, e.g. paracetamol" aria-label="Search products" />
+      </div>
+      <div class="filter-row" id="filter-row"></div>
+      <div id="product-grid" class="grid-4"></div>
+      <div class="empty-state" id="empty-state" style="display:none;">
+        <h3>No matches</h3>
+        <p class="mt-0">Try a different search term or category — or reach out and we'll check what's in stock.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand">
+        <svg width="30" height="30" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="14" cy="22" r="9" stroke="#6FB6A3" stroke-width="3.2"/>
+          <line x1="14" y1="17.5" x2="14" y2="26.5" stroke="#D9B876" stroke-width="2.6" stroke-linecap="round"/>
+          <line x1="9.5" y1="22" x2="18.5" y2="22" stroke="#D9B876" stroke-width="2.6" stroke-linecap="round"/>
+          <line x1="22.5" y1="22" x2="38" y2="22" stroke="#D9B876" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-word">Tankey Pharmacy</span>
+      </div>
+      <p style="color:rgba(255,255,255,0.7); max-width:34ch;">Where care is the key. Serving the community with genuine medicines and honest guidance.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul class="footer-list">
+        <li><a href="products.html">Products</a></li>
+        <li><a href="order.html">Order &amp; refill</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <ul class="footer-list">
+        <li>Open 24 hours</li>
+        <li>Every day, including public holidays</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Reach us</h4>
+      <ul class="footer-list">
+        <li><a href="tel:+2348063927767">0806 392 7767</a></li>
+        <li><a href="https://wa.me/2348063927767" target="_blank" rel="noopener">WhatsApp us</a></li>
+        <li>Okpanam Road, Asaba, Delta State</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> Tankey Pharmacy. All rights reserved.</span>
+    <span>Open 24/7 · Okpanam Road, Asaba, Delta State</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  let activeCategory = "All";
+  let searchTerm = "";
+
+  const filterRow = document.getElementById("filter-row");
+  CATEGORIES.forEach((cat) => {
+    const chip = document.createElement("button");
+    chip.className = "chip" + (cat === "All" ? " active" : "");
+    chip.textContent = cat;
+    chip.addEventListener("click", () => {
+      activeCategory = cat;
+      filterRow.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+      chip.classList.add("active");
+      renderProducts();
+    });
+    filterRow.appendChild(chip);
+  });
+
+  document.getElementById("search-input").addEventListener("input", (e) => {
+    searchTerm = e.target.value.trim().toLowerCase();
+    renderProducts();
+  });
+
+  function renderProducts() {
+    const grid = document.getElementById("product-grid");
+    const empty = document.getElementById("empty-state");
+    const filtered = TANKEY_PRODUCTS.filter((p) => {
+      const matchesCat = activeCategory === "All" || p.cat === activeCategory;
+      const matchesSearch = !searchTerm || p.name.toLowerCase().includes(searchTerm) || p.desc.toLowerCase().includes(searchTerm);
+      return matchesCat && matchesSearch;
+    });
+
+    grid.innerHTML = "";
+    empty.style.display = filtered.length === 0 ? "block" : "none";
+
+    filtered.forEach((p) => {
+      const el = document.createElement("div");
+      el.className = "product-card";
+      el.innerHTML = `
+        <div class="product-media">
+          ${p.rx ? '<span class="rx-flag">Rx</span>' : ""}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>
+        </div>
+        <div class="product-body">
+          <span class="product-cat">${p.cat}</span>
+          <h3>${p.name}</h3>
+          <p class="product-desc">${p.desc}</p>
+          <div class="product-foot">
+            <span class="price">${formatNaira(p.price)}</span>
+            <button class="btn btn-primary btn-sm" onclick="addToCart('${p.id}'); this.textContent='Added ✓'; setTimeout(()=>this.textContent='Add',900);">Add</button>
+          </div>
+        </div>`;
+      grid.appendChild(el);
+    });
+  }
+
+  renderProducts();
+</script>
+</body>
+</html>
